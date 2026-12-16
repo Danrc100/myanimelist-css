@@ -30,7 +30,6 @@
 .data.image a[href^="/anime/64084/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1341/159753.jpg);}
 .data.image a[href^="/anime/44074/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1135/114867.jpg);}
 .data.image a[href^="/anime/63292/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1016/159863.jpg);}
-.data.image a[href^="/anime/63489/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1158/158138.jpg);}
 .data.image a[href^="/anime/53888/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1426/139388.jpg);}
 .data.image a[href^="/anime/63751/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1195/160543.jpg);}
 .data.image a[href^="/anime/63712/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1760/159941.jpg);}
@@ -55,6 +54,8 @@
 .data.image a[href^="/anime/61637/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1765/154087.jpg);}
 .data.image a[href^="/anime/31646/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1590/154000.jpg);}
 .data.image a[href^="/anime/35180/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/3/88469.jpg);}
+.data.image a[href^="/anime/38101/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1819/97947.jpg);}
+.data.image a[href^="/anime/39783/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1775/109514.jpg);}
 .data.image a[href^="/anime/41457/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1987/117507.jpg);}
 .data.image a[href^="/anime/48569/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1321/117508.jpg);}
 .data.image a[href^="/anime/49235/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1971/115976.jpg);}
@@ -836,6 +837,7 @@
 .data.image a[href^="/anime/48736/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1179/119897.jpg);}
 .data.image a[href^="/anime/53065/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1024/150787.jpg);}
 .data.image a[href^="/anime/23209/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1112/130966.jpg);}
+.data.image a[href^="/anime/63489/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1158/158138.jpg);}
 .data.image a[href^="/anime/35839/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/6/89879.jpg);}
 .data.image a[href^="/anime/50209/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1291/118973.jpg);}
 .data.image a[href^="/anime/22101/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/4/59259.jpg);}
@@ -1051,7 +1053,6 @@
 .data.image a[href^="/anime/53802/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1779/143584.jpg);}
 .data.image a[href^="/anime/9624/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/2/81172.jpg);}
 .data.image a[href^="/anime/36793/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1327/93616.jpg);}
-.data.image a[href^="/anime/38101/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1819/97947.jpg);}
 .data.image a[href^="/anime/32998/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/13/80515.jpg);}
 .data.image a[href^="/anime/36039/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1921/91085.jpg);}
 .data.image a[href^="/anime/12291/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/5/46489.jpg);}
@@ -1371,7 +1372,6 @@
 .data.image a[href^="/anime/43325/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1200/111522.jpg);}
 .data.image a[href^="/anime/15911/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/12/48747.jpg);}
 .data.image a[href^="/anime/23283/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1417/117422.jpg);}
-.data.image a[href^="/anime/1840/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/2/22740.jpg);}
 .data.image a[href^="/anime/16005/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/11/44522.jpg);}
 .data.image a[href^="/anime/5300/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/4/79738.jpg);}
 .data.image a[href^="/anime/31245/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/3/82121.jpg);}
@@ -1649,6 +1649,7 @@
 .data.image a[href^="/anime/61217/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1821/154043.jpg);}
 .data.image a[href^="/anime/56009/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1062/151911.jpg);}
 .data.image a[href^="/anime/55514/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1944/148218.jpg);}
+.data.image a[href^="/anime/1840/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/2/22740.jpg);}
 .data.image a[href^="/anime/14075/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/7/42453.jpg);}
 .data.image a[href^="/anime/63794/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1052/159561.jpg);}
 .data.image a[href^="/anime/64892/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1872/159797.jpg);}
@@ -1687,6 +1688,7 @@
 .data.image a[href^="/anime/51212/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1651/128718.jpg);}
 .data.image a[href^="/anime/65032/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1955/160167.jpg);}
 .data.image a[href^="/anime/61756/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1230/160917.jpg);}
+.data.image a[href^="/anime/63706/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1425/161476.jpg);}
 .data.image a[href^="/anime/64253/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1301/159145.jpg);}
 .data.image a[href^="/anime/61813/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1719/160957.jpg);}
 .data.image a[href^="/anime/54791/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1095/140582.jpg);}
@@ -1787,6 +1789,7 @@
 .data.image a[href^="/anime/63139/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1376/161216.jpg);}
 .data.image a[href^="/anime/65087/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1603/160328.jpg);}
 .data.image a[href^="/anime/56732/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1901/162064.jpg);}
+.data.image a[href^="/anime/65066/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1927/160249.jpg);}
 .data.image a[href^="/anime/62951/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1452/161317.jpg);}
 .data.image a[href^="/anime/61338/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1058/160088.jpg);}
 .data.image a[href^="/anime/64665/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1589/161591.jpg);}
@@ -1807,6 +1810,7 @@
 .data.image a[href^="/anime/63129/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1803/154473.jpg);}
 .data.image a[href^="/anime/65070/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1261/160258.jpg);}
 .data.image a[href^="/anime/65144/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1794/160460.jpg);}
+.data.image a[href^="/anime/63885/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1384/160534.jpg);}
 .data.image a[href^="/anime/57557/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1157/161483.jpg);}
 .data.image a[href^="/anime/59873/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1711/156333.jpg);}
 .data.image a[href^="/anime/64516/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1928/158795.jpg);}
@@ -1823,6 +1827,7 @@
 .data.image a[href^="/anime/60587/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1151/149200.jpg);}
 .data.image a[href^="/anime/64643/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1126/161474.jpg);}
 .data.image a[href^="/anime/60267/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1802/160893.jpg);}
+.data.image a[href^="/anime/63424/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1785/160710.jpg);}
 .data.image a[href^="/anime/65335/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1743/160918.jpg);}
 .data.image a[href^="/anime/63778/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1817/156236.jpg);}
 .data.image a[href^="/anime/63763/"]:before{background-image:url(https://cdn.myanimelist.net/images/anime/1376/160462.jpg);}
